@@ -70,6 +70,21 @@
       },
       {
         "rank": 2,
+        "teamId": "380",
+        "team": "Wolverhampton Wanderers",
+        "played": 18,
+        "won": 10,
+        "drawn": 5,
+        "lost": 3,
+        "goalsFor": 31,
+        "goalsAgainst": 19,
+        "goalDifference": 12,
+        "points": 35,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 3,
         "teamId": "336",
         "team": "Stoke City",
         "played": 17,
@@ -80,21 +95,6 @@
         "goalsAgainst": 19,
         "goalDifference": 8,
         "points": 35,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 3,
-        "teamId": "380",
-        "team": "Wolverhampton Wanderers",
-        "played": 17,
-        "won": 10,
-        "drawn": 4,
-        "lost": 3,
-        "goalsFor": 31,
-        "goalsAgainst": 19,
-        "goalDifference": 12,
-        "points": 34,
         "deduction": 0,
         "isBlues": false
       },
@@ -160,6 +160,21 @@
       },
       {
         "rank": 8,
+        "teamId": "365",
+        "team": "Blackburn Rovers",
+        "played": 18,
+        "won": 8,
+        "drawn": 4,
+        "lost": 6,
+        "goalsFor": 26,
+        "goalsAgainst": 25,
+        "goalDifference": 1,
+        "points": 28,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 9,
         "teamId": "318",
         "team": "Swansea City",
         "played": 17,
@@ -174,7 +189,22 @@
         "isBlues": false
       },
       {
-        "rank": 9,
+        "rank": 10,
+        "teamId": "381",
+        "team": "Norwich City",
+        "played": 18,
+        "won": 8,
+        "drawn": 2,
+        "lost": 8,
+        "goalsFor": 36,
+        "goalsAgainst": 27,
+        "goalDifference": 9,
+        "points": 26,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 11,
         "teamId": "398",
         "team": "Sheffield United",
         "played": 17,
@@ -189,7 +219,7 @@
         "isBlues": false
       },
       {
-        "rank": 10,
+        "rank": 12,
         "teamId": "385",
         "team": "Portsmouth",
         "played": 17,
@@ -200,36 +230,6 @@
         "goalsAgainst": 19,
         "goalDifference": 3,
         "points": 26,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 11,
-        "teamId": "381",
-        "team": "Norwich City",
-        "played": 17,
-        "won": 8,
-        "drawn": 1,
-        "lost": 8,
-        "goalsFor": 35,
-        "goalsAgainst": 26,
-        "goalDifference": 9,
-        "points": 25,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 12,
-        "teamId": "365",
-        "team": "Blackburn Rovers",
-        "played": 17,
-        "won": 7,
-        "drawn": 4,
-        "lost": 6,
-        "goalsFor": 25,
-        "goalsAgainst": 25,
-        "goalDifference": 0,
-        "points": 25,
         "deduction": 0,
         "isBlues": false
       },
@@ -267,13 +267,13 @@
         "rank": 15,
         "teamId": "372",
         "team": "Charlton Athletic",
-        "played": 17,
+        "played": 18,
         "won": 5,
         "drawn": 5,
-        "lost": 7,
+        "lost": 8,
         "goalsFor": 18,
-        "goalsAgainst": 25,
-        "goalDifference": -7,
+        "goalsAgainst": 26,
+        "goalDifference": -8,
         "points": 20,
         "deduction": 0,
         "isBlues": false
@@ -340,6 +340,21 @@
       },
       {
         "rank": 20,
+        "teamId": "314",
+        "team": "Lincoln City",
+        "played": 18,
+        "won": 4,
+        "drawn": 4,
+        "lost": 10,
+        "goalsFor": 15,
+        "goalsAgainst": 31,
+        "goalDifference": -16,
+        "points": 16,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 21,
         "teamId": "395",
         "team": "Watford",
         "played": 17,
@@ -354,32 +369,17 @@
         "isBlues": false
       },
       {
-        "rank": 21,
-        "teamId": "314",
-        "team": "Lincoln City",
-        "played": 17,
-        "won": 4,
-        "drawn": 3,
-        "lost": 10,
-        "goalsFor": 15,
-        "goalsAgainst": 31,
-        "goalDifference": -16,
-        "points": 15,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
         "rank": 22,
         "teamId": "394",
         "team": "Preston North End",
-        "played": 17,
+        "played": 18,
         "won": 3,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 11,
-        "goalsFor": 18,
-        "goalsAgainst": 31,
+        "goalsFor": 19,
+        "goalsAgainst": 32,
         "goalDifference": -13,
-        "points": 12,
+        "points": 13,
         "deduction": 0,
         "isBlues": false
       },
@@ -2411,20 +2411,88 @@
       "competitionCode": "championship",
       "round": "Matchday 18",
       "timeKnown": true,
-      "status": "scheduled",
-      "statusDetail": null,
+      "status": "live",
+      "statusDetail": "58'",
       "venue": "St. Andrew's Stadium",
       "attendance": null,
       "homeTeam": "Birmingham City",
       "awayTeam": "Bolton Wanderers",
       "bluesHome": true,
-      "homeScore": null,
-      "awayScore": null,
-      "scorers": [],
-      "cards": [],
+      "homeScore": 2,
+      "awayScore": 2,
+      "scorers": [
+        {
+          "team": "Birmingham City",
+          "player": "Christoph Klarer",
+          "minute": "8'",
+          "kind": "goal",
+          "assist": "Liam Millar",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 1, Bolton Wanderers 0. Christoph Klarer (Birmingham City) header from the left side of the six yard box to the bottom right corner. Assisted by Liam Millar with a cross following a corner."
+        },
+        {
+          "team": "Bolton Wanderers",
+          "player": "Samuel Iling-Junior",
+          "minute": "43'",
+          "kind": "goal",
+          "assist": "Josh Sheehan",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 1, Bolton Wanderers 1. Samuel Iling-Junior (Bolton Wanderers) left footed shot from the centre of the box to the centre of the goal. Assisted by Josh Sheehan."
+        },
+        {
+          "team": "Bolton Wanderers",
+          "player": "Ruben Rodrigues",
+          "minute": "51'",
+          "kind": "goal",
+          "assist": "Gaizka Larrazabal",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 1, Bolton Wanderers 2. Rúben Rodrigues (Bolton Wanderers) left footed shot from very close range to the bottom left corner. Assisted by Gaizka Larrazabal with a cross following a fast break."
+        },
+        {
+          "team": "Birmingham City",
+          "player": "August Priske",
+          "minute": "56'",
+          "kind": "goal",
+          "assist": "Christoph Klarer",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 2, Bolton Wanderers 2. August Priske (Birmingham City) left footed shot from very close range to the bottom left corner. Assisted by Christoph Klarer with a headed pass following a set piece situation."
+        }
+      ],
+      "cards": [
+        {
+          "team": "Birmingham City",
+          "player": "James Beadle",
+          "minute": "28'",
+          "kind": "red",
+          "detail": null
+        }
+      ],
       "scorersComplete": false,
-      "stats": null,
-      "statsAvailable": false,
+      "stats": {
+        "home": {
+          "foulsCommitted": "9",
+          "yellowCards": "0",
+          "redCards": "1",
+          "offsides": "1",
+          "wonCorners": "1",
+          "saves": "4",
+          "possessionPct": "39.7",
+          "totalShots": "3",
+          "shotsOnTarget": "2"
+        },
+        "away": {
+          "foulsCommitted": "8",
+          "yellowCards": "0",
+          "redCards": "0",
+          "offsides": "2",
+          "wonCorners": "3",
+          "saves": "0",
+          "possessionPct": "60.3",
+          "totalShots": "13",
+          "shotsOnTarget": "6"
+        }
+      },
+      "statsAvailable": true,
       "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401880136",
       "kickoffUtc": "2026-11-28T15:00:00Z",
       "dateShort": "Sat 28 Nov",
@@ -3338,6 +3406,6 @@
       }
     ]
   },
-  "updatedAt": "2026-11-28T04:17:27Z",
-  "updatedLabel": "Saturday 28 November 2026, 04:17 UK"
+  "updatedAt": "2026-11-28T16:18:33Z",
+  "updatedLabel": "Saturday 28 November 2026, 16:18 UK"
 }
