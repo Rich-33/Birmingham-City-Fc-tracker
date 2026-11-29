@@ -145,6 +145,21 @@
       },
       {
         "rank": 7,
+        "teamId": "318",
+        "team": "Swansea City",
+        "played": 18,
+        "won": 9,
+        "drawn": 3,
+        "lost": 6,
+        "goalsFor": 28,
+        "goalsAgainst": 22,
+        "goalDifference": 6,
+        "points": 30,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 8,
         "teamId": "334",
         "team": "Queens Park Rangers",
         "played": 18,
@@ -159,7 +174,7 @@
         "isBlues": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "teamId": "365",
         "team": "Blackburn Rovers",
         "played": 18,
@@ -174,7 +189,7 @@
         "isBlues": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "teamId": "371",
         "team": "West Ham United",
         "played": 18,
@@ -189,7 +204,7 @@
         "isBlues": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "teamId": "398",
         "team": "Sheffield United",
         "played": 18,
@@ -199,21 +214,6 @@
         "goalsFor": 27,
         "goalsAgainst": 21,
         "goalDifference": 6,
-        "points": 27,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 11,
-        "teamId": "318",
-        "team": "Swansea City",
-        "played": 17,
-        "won": 8,
-        "drawn": 3,
-        "lost": 6,
-        "goalsFor": 25,
-        "goalsAgainst": 22,
-        "goalDifference": 3,
         "points": 27,
         "deduction": 0,
         "isBlues": false
@@ -310,21 +310,6 @@
       },
       {
         "rank": 18,
-        "teamId": "347",
-        "team": "Cardiff City",
-        "played": 17,
-        "won": 4,
-        "drawn": 6,
-        "lost": 7,
-        "goalsFor": 28,
-        "goalsAgainst": 33,
-        "goalDifference": -5,
-        "points": 18,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 19,
         "teamId": "391",
         "team": "Millwall",
         "played": 18,
@@ -334,6 +319,21 @@
         "goalsFor": 24,
         "goalsAgainst": 31,
         "goalDifference": -7,
+        "points": 18,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 19,
+        "teamId": "347",
+        "team": "Cardiff City",
+        "played": 18,
+        "won": 4,
+        "drawn": 6,
+        "lost": 8,
+        "goalsFor": 28,
+        "goalsAgainst": 36,
+        "goalDifference": -8,
         "points": 18,
         "deduction": 0,
         "isBlues": false
@@ -3456,6 +3456,6 @@
       }
     ]
   },
-  "updatedAt": "2026-11-29T03:18:47Z",
-  "updatedLabel": "Sunday 29 November 2026, 03:18 UK"
+  "updatedAt": "2026-11-29T16:25:45Z",
+  "updatedLabel": "Sunday 29 November 2026, 16:25 UK"
 }
