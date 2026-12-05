@@ -175,6 +175,36 @@
       },
       {
         "rank": 9,
+        "teamId": "371",
+        "team": "West Ham United",
+        "played": 19,
+        "won": 7,
+        "drawn": 7,
+        "lost": 5,
+        "goalsFor": 40,
+        "goalsAgainst": 26,
+        "goalDifference": 14,
+        "points": 28,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 10,
+        "teamId": "398",
+        "team": "Sheffield United",
+        "played": 19,
+        "won": 7,
+        "drawn": 7,
+        "lost": 5,
+        "goalsFor": 28,
+        "goalsAgainst": 22,
+        "goalDifference": 6,
+        "points": 28,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 11,
         "teamId": "365",
         "team": "Blackburn Rovers",
         "played": 18,
@@ -185,36 +215,6 @@
         "goalsAgainst": 25,
         "goalDifference": 1,
         "points": 28,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 10,
-        "teamId": "371",
-        "team": "West Ham United",
-        "played": 18,
-        "won": 7,
-        "drawn": 6,
-        "lost": 5,
-        "goalsFor": 39,
-        "goalsAgainst": 25,
-        "goalDifference": 14,
-        "points": 27,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 11,
-        "teamId": "398",
-        "team": "Sheffield United",
-        "played": 18,
-        "won": 7,
-        "drawn": 6,
-        "lost": 5,
-        "goalsFor": 27,
-        "goalsAgainst": 21,
-        "goalDifference": 6,
-        "points": 27,
         "deduction": 0,
         "isBlues": false
       },
@@ -3456,6 +3456,6 @@
       }
     ]
   },
-  "updatedAt": "2026-11-29T16:25:45Z",
-  "updatedLabel": "Sunday 29 November 2026, 16:25 UK"
+  "updatedAt": "2026-12-05T03:51:19Z",
+  "updatedLabel": "Saturday 5 December 2026, 03:51 UK"
 }
