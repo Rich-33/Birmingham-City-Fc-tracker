@@ -372,14 +372,14 @@
         "rank": 22,
         "teamId": "379",
         "team": "Burnley",
-        "played": 18,
+        "played": 19,
         "won": 2,
-        "drawn": 8,
+        "drawn": 9,
         "lost": 8,
-        "goalsFor": 25,
-        "goalsAgainst": 35,
+        "goalsFor": 26,
+        "goalsAgainst": 36,
         "goalDifference": -10,
-        "points": 14,
+        "points": 15,
         "deduction": 0,
         "isBlues": false
       },
@@ -387,14 +387,14 @@
         "rank": 23,
         "teamId": "394",
         "team": "Preston North End",
-        "played": 18,
+        "played": 19,
         "won": 3,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 11,
-        "goalsFor": 19,
-        "goalsAgainst": 32,
+        "goalsFor": 20,
+        "goalsAgainst": 33,
         "goalDifference": -13,
-        "points": 13,
+        "points": 14,
         "deduction": 0,
         "isBlues": false
       },
@@ -3537,6 +3537,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T03:31:20Z",
-  "updatedLabel": "Sunday 6 December 2026, 03:31 UK"
+  "updatedAt": "2026-12-06T16:29:32Z",
+  "updatedLabel": "Sunday 6 December 2026, 16:29 UK"
 }
