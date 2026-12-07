@@ -21,7 +21,6 @@
     "No matchday number for Friday 26 February: Birmingham City v West Bromwich Albion."
   ],
   "gaps": [
-    "FA Cup: no Birmingham City fixture has been published for 2026/27 yet.",
     "Attendance was not published for 7 finished matches. Those rows leave it blank."
   ],
   "competitions": [
@@ -45,9 +44,9 @@
       "code": "fa-cup",
       "name": "FA Cup",
       "fullName": "FA Cup",
-      "listed": 0,
-      "upcoming": 0,
-      "note": "No 2026/27 FA Cup tie for Birmingham has been published yet."
+      "listed": 1,
+      "upcoming": 1,
+      "note": null
     }
   ],
   "table": {
@@ -737,7 +736,7 @@
         },
         {
           "team": "Birmingham City",
-          "player": "Jhon Solis",
+          "player": "Jhon Solís",
           "minute": "37'",
           "kind": "yellow",
           "detail": null
@@ -933,7 +932,7 @@
         },
         {
           "team": "Birmingham City",
-          "player": "Jhon Solis",
+          "player": "Jhon Solís",
           "minute": "77'",
           "kind": "yellow",
           "detail": null
@@ -1363,7 +1362,7 @@
           "player": "Liam Millar",
           "minute": "55'",
           "kind": "goal",
-          "assist": "Jhon Solis",
+          "assist": "Jhon Solís",
           "ownGoalByClub": null,
           "text": "Goal! Birmingham City 1, Middlesbrough 1. Liam Millar (Birmingham City) left footed shot from the left side of the box to the bottom left corner. Assisted by Jhon Solís."
         },
@@ -1691,7 +1690,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solis",
+          "player": "Jhon Solís",
           "minute": "23'",
           "kind": "yellow",
           "detail": null
@@ -1788,7 +1787,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solis",
+          "player": "Jhon Solís",
           "minute": "50'",
           "kind": "yellow",
           "detail": null
@@ -1992,7 +1991,7 @@
           "player": "Max Bird",
           "minute": "16'",
           "kind": "goal",
-          "assist": "Jhon Solis",
+          "assist": "Jhon Solís",
           "ownGoalByClub": null,
           "text": "Goal! Birmingham City 2, Millwall 0. Max Bird (Birmingham City) left footed shot from the centre of the box to the bottom right corner. Assisted by Jhon Solís with a headed pass."
         },
@@ -2325,7 +2324,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solis",
+          "player": "Jhon Solís",
           "minute": "20'",
           "kind": "yellow",
           "detail": null
@@ -2784,6 +2783,32 @@
       "kickoffUtc": "2027-01-01T15:00:00Z",
       "dateShort": "Fri 1 Jan",
       "dateLong": "Friday 1 January",
+      "timeUk": "15:00"
+    },
+    {
+      "id": "401939120",
+      "competition": "FA Cup",
+      "competitionCode": "fa-cup",
+      "round": null,
+      "timeKnown": true,
+      "status": "scheduled",
+      "statusDetail": null,
+      "venue": "The Croud Meadow",
+      "attendance": null,
+      "homeTeam": "Shrewsbury Town",
+      "awayTeam": "Birmingham City",
+      "bluesHome": false,
+      "homeScore": null,
+      "awayScore": null,
+      "scorers": [],
+      "cards": [],
+      "scorersComplete": false,
+      "stats": null,
+      "statsAvailable": false,
+      "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401939120",
+      "kickoffUtc": "2027-01-09T15:00:00Z",
+      "dateShort": "Sat 9 Jan",
+      "dateLong": "Saturday 9 January",
       "timeUk": "15:00"
     },
     {
@@ -3476,7 +3501,7 @@
         "red": 0
       },
       {
-        "player": "Jhon Solis",
+        "player": "Jhon Solís",
         "yellow": 5,
         "red": 0
       },
@@ -3537,6 +3562,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-06T16:29:32Z",
-  "updatedLabel": "Sunday 6 December 2026, 16:29 UK"
+  "updatedAt": "2026-12-07T20:55:05Z",
+  "updatedLabel": "Monday 7 December 2026, 20:55 UK"
 }
