@@ -21,7 +21,7 @@
     "No matchday number for Friday 26 February: Birmingham City v West Bromwich Albion."
   ],
   "gaps": [
-    "Attendance was not published for 7 finished matches. Those rows leave it blank."
+    "Attendance was not published for 8 finished matches. Those rows leave it blank."
   ],
   "competitions": [
     {
@@ -29,7 +29,7 @@
       "name": "Championship",
       "fullName": "EFL Championship",
       "listed": 46,
-      "upcoming": 27,
+      "upcoming": 26,
       "note": null
     },
     {
@@ -56,34 +56,49 @@
         "rank": 1,
         "teamId": "380",
         "team": "Wolverhampton Wanderers",
-        "played": 19,
-        "won": 11,
+        "played": 20,
+        "won": 12,
         "drawn": 5,
         "lost": 3,
-        "goalsFor": 35,
+        "goalsFor": 36,
         "goalsAgainst": 20,
-        "goalDifference": 15,
-        "points": 38,
+        "goalDifference": 16,
+        "points": 41,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 2,
-        "teamId": "383",
-        "team": "West Bromwich Albion",
-        "played": 19,
+        "teamId": "369",
+        "team": "Middlesbrough",
+        "played": 20,
         "won": 11,
-        "drawn": 5,
+        "drawn": 6,
         "lost": 3,
-        "goalsFor": 31,
-        "goalsAgainst": 18,
-        "goalDifference": 13,
-        "points": 38,
+        "goalsFor": 37,
+        "goalsAgainst": 23,
+        "goalDifference": 14,
+        "points": 39,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 3,
+        "teamId": "383",
+        "team": "West Bromwich Albion",
+        "played": 20,
+        "won": 11,
+        "drawn": 6,
+        "lost": 3,
+        "goalsFor": 32,
+        "goalsAgainst": 19,
+        "goalDifference": 13,
+        "points": 39,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 4,
         "teamId": "336",
         "team": "Stoke City",
         "played": 19,
@@ -98,49 +113,34 @@
         "isBlues": false
       },
       {
-        "rank": 4,
-        "teamId": "369",
-        "team": "Middlesbrough",
-        "played": 19,
-        "won": 10,
-        "drawn": 6,
-        "lost": 3,
-        "goalsFor": 35,
-        "goalsAgainst": 23,
-        "goalDifference": 12,
-        "points": 36,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
         "rank": 5,
-        "teamId": "318",
-        "team": "Swansea City",
-        "played": 19,
-        "won": 10,
-        "drawn": 3,
-        "lost": 6,
-        "goalsFor": 32,
+        "teamId": "392",
+        "team": "Birmingham City",
+        "played": 20,
+        "won": 9,
+        "drawn": 6,
+        "lost": 5,
+        "goalsFor": 36,
         "goalsAgainst": 24,
-        "goalDifference": 8,
+        "goalDifference": 12,
         "points": 33,
         "deduction": 0,
-        "isBlues": false
+        "isBlues": true
       },
       {
         "rank": 6,
-        "teamId": "392",
-        "team": "Birmingham City",
-        "played": 19,
-        "won": 9,
-        "drawn": 5,
-        "lost": 5,
+        "teamId": "318",
+        "team": "Swansea City",
+        "played": 20,
+        "won": 10,
+        "drawn": 3,
+        "lost": 7,
         "goalsFor": 33,
-        "goalsAgainst": 21,
-        "goalDifference": 12,
-        "points": 32,
+        "goalsAgainst": 26,
+        "goalDifference": 7,
+        "points": 33,
         "deduction": 0,
-        "isBlues": true
+        "isBlues": false
       },
       {
         "rank": 7,
@@ -159,14 +159,14 @@
       },
       {
         "rank": 8,
-        "teamId": "334",
-        "team": "Queens Park Rangers",
-        "played": 19,
+        "teamId": "398",
+        "team": "Sheffield United",
+        "played": 20,
         "won": 7,
         "drawn": 8,
-        "lost": 4,
-        "goalsFor": 27,
-        "goalsAgainst": 21,
+        "lost": 5,
+        "goalsFor": 30,
+        "goalsAgainst": 24,
         "goalDifference": 6,
         "points": 29,
         "deduction": 0,
@@ -174,31 +174,31 @@
       },
       {
         "rank": 9,
-        "teamId": "371",
-        "team": "West Ham United",
-        "played": 19,
+        "teamId": "334",
+        "team": "Queens Park Rangers",
+        "played": 20,
         "won": 7,
-        "drawn": 7,
+        "drawn": 8,
         "lost": 5,
-        "goalsFor": 40,
-        "goalsAgainst": 26,
-        "goalDifference": 14,
-        "points": 28,
+        "goalsFor": 27,
+        "goalsAgainst": 22,
+        "goalDifference": 5,
+        "points": 29,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 10,
-        "teamId": "398",
-        "team": "Sheffield United",
-        "played": 19,
+        "teamId": "352",
+        "team": "Wrexham",
+        "played": 20,
         "won": 7,
-        "drawn": 7,
+        "drawn": 8,
         "lost": 5,
-        "goalsFor": 28,
+        "goalsFor": 24,
         "goalsAgainst": 22,
-        "goalDifference": 6,
-        "points": 28,
+        "goalDifference": 2,
+        "points": 29,
         "deduction": 0,
         "isBlues": false
       },
@@ -206,49 +206,64 @@
         "rank": 11,
         "teamId": "365",
         "team": "Blackburn Rovers",
-        "played": 19,
+        "played": 20,
         "won": 8,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 7,
-        "goalsFor": 27,
-        "goalsAgainst": 28,
+        "goalsFor": 29,
+        "goalsAgainst": 30,
         "goalDifference": -1,
-        "points": 28,
+        "points": 29,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 12,
-        "teamId": "381",
-        "team": "Norwich City",
-        "played": 19,
-        "won": 8,
-        "drawn": 3,
-        "lost": 8,
-        "goalsFor": 37,
+        "teamId": "371",
+        "team": "West Ham United",
+        "played": 20,
+        "won": 7,
+        "drawn": 7,
+        "lost": 6,
+        "goalsFor": 40,
         "goalsAgainst": 28,
-        "goalDifference": 9,
-        "points": 27,
+        "goalDifference": 12,
+        "points": 28,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 13,
-        "teamId": "352",
-        "team": "Wrexham",
-        "played": 19,
-        "won": 6,
-        "drawn": 8,
-        "lost": 5,
-        "goalsFor": 22,
-        "goalsAgainst": 22,
-        "goalDifference": 0,
-        "points": 26,
+        "teamId": "381",
+        "team": "Norwich City",
+        "played": 20,
+        "won": 8,
+        "drawn": 4,
+        "lost": 8,
+        "goalsFor": 39,
+        "goalsAgainst": 30,
+        "goalDifference": 9,
+        "points": 28,
         "deduction": 0,
         "isBlues": false
       },
       {
         "rank": 14,
+        "teamId": "358",
+        "team": "Bolton Wanderers",
+        "played": 20,
+        "won": 8,
+        "drawn": 3,
+        "lost": 9,
+        "goalsFor": 31,
+        "goalsAgainst": 37,
+        "goalDifference": -6,
+        "points": 27,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 15,
         "teamId": "385",
         "team": "Portsmouth",
         "played": 19,
@@ -263,31 +278,16 @@
         "isBlues": false
       },
       {
-        "rank": 15,
-        "teamId": "358",
-        "team": "Bolton Wanderers",
-        "played": 19,
-        "won": 7,
-        "drawn": 3,
-        "lost": 9,
-        "goalsFor": 29,
-        "goalsAgainst": 36,
-        "goalDifference": -7,
-        "points": 24,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
         "rank": 16,
         "teamId": "372",
         "team": "Charlton Athletic",
-        "played": 19,
+        "played": 20,
         "won": 6,
         "drawn": 5,
-        "lost": 8,
+        "lost": 9,
         "goalsFor": 20,
-        "goalsAgainst": 27,
-        "goalDifference": -7,
+        "goalsAgainst": 29,
+        "goalDifference": -9,
         "points": 23,
         "deduction": 0,
         "isBlues": false
@@ -296,14 +296,14 @@
         "rank": 17,
         "teamId": "391",
         "team": "Millwall",
-        "played": 19,
+        "played": 20,
         "won": 6,
-        "drawn": 3,
+        "drawn": 4,
         "lost": 10,
-        "goalsFor": 26,
-        "goalsAgainst": 32,
+        "goalsFor": 28,
+        "goalsAgainst": 34,
         "goalDifference": -6,
-        "points": 21,
+        "points": 22,
         "deduction": 0,
         "isBlues": false
       },
@@ -311,14 +311,14 @@
         "rank": 18,
         "teamId": "347",
         "team": "Cardiff City",
-        "played": 19,
+        "played": 20,
         "won": 5,
-        "drawn": 6,
+        "drawn": 7,
         "lost": 8,
-        "goalsFor": 31,
-        "goalsAgainst": 38,
+        "goalsFor": 32,
+        "goalsAgainst": 39,
         "goalDifference": -7,
-        "points": 21,
+        "points": 22,
         "deduction": 0,
         "isBlues": false
       },
@@ -341,14 +341,14 @@
         "rank": 20,
         "teamId": "395",
         "team": "Watford",
-        "played": 19,
+        "played": 20,
         "won": 4,
-        "drawn": 4,
+        "drawn": 5,
         "lost": 11,
-        "goalsFor": 14,
-        "goalsAgainst": 30,
+        "goalsFor": 17,
+        "goalsAgainst": 33,
         "goalDifference": -16,
-        "points": 16,
+        "points": 17,
         "deduction": 0,
         "isBlues": false
       },
@@ -2635,20 +2635,141 @@
       "competitionCode": "championship",
       "round": "Matchday 20",
       "timeKnown": true,
-      "status": "scheduled",
-      "statusDetail": null,
+      "status": "finished",
+      "statusDetail": "FT",
       "venue": "St. Andrew's Stadium",
       "attendance": null,
       "homeTeam": "Birmingham City",
       "awayTeam": "Watford",
       "bluesHome": true,
-      "homeScore": null,
-      "awayScore": null,
-      "scorers": [],
-      "cards": [],
-      "scorersComplete": false,
-      "stats": null,
-      "statsAvailable": false,
+      "homeScore": 3,
+      "awayScore": 3,
+      "scorers": [
+        {
+          "team": "Birmingham City",
+          "player": "August Priske",
+          "minute": "5'",
+          "kind": "goal",
+          "assist": "Max Bird",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 1, Watford 0. August Priske (Birmingham City) right footed shot from outside the box to the bottom right corner. Assisted by Max Bird with a through ball following a fast break."
+        },
+        {
+          "team": "Birmingham City",
+          "player": "Max Bird",
+          "minute": "42'",
+          "kind": "goal",
+          "assist": "Patrick Roberts",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 2, Watford 0. Max Bird (Birmingham City) left footed shot from the centre of the box to the bottom right corner. Assisted by Patrick Roberts."
+        },
+        {
+          "team": "Watford",
+          "player": "Iker Bravo",
+          "minute": "53'",
+          "kind": "goal",
+          "assist": "Kwadwo Baah",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 2, Watford 1. Iker Bravo (Watford) right footed shot from the centre of the box to the high centre of the goal. Assisted by Kwadwo Baah following a fast break."
+        },
+        {
+          "team": "Watford",
+          "player": "Edo Kayembe",
+          "minute": "62'",
+          "kind": "goal",
+          "assist": null,
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 2, Watford 2. Edo Kayembe (Watford) left footed shot from outside the box to the bottom right corner following a set piece situation."
+        },
+        {
+          "team": "Birmingham City",
+          "player": "Liam Millar",
+          "minute": "71'",
+          "kind": "goal",
+          "assist": null,
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 3, Watford 2. Liam Millar (Birmingham City) right footed shot from the centre of the box to the bottom right corner."
+        },
+        {
+          "team": "Watford",
+          "player": "Luca Kjerrumgaard",
+          "minute": "79'",
+          "kind": "goal",
+          "assist": null,
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 3, Watford 3. Luca Kjerrumgaard (Watford) right footed shot from the centre of the box to the centre of the goal following a fast break."
+        }
+      ],
+      "cards": [
+        {
+          "team": "Birmingham City",
+          "player": "Christoph Klarer",
+          "minute": "35'",
+          "kind": "yellow",
+          "detail": null
+        },
+        {
+          "team": "Watford",
+          "player": "Iker Bravo",
+          "minute": "40'",
+          "kind": "yellow",
+          "detail": null
+        },
+        {
+          "team": "Watford",
+          "player": "Matthew Pollock",
+          "minute": "58'",
+          "kind": "yellow",
+          "detail": null
+        },
+        {
+          "team": "Watford",
+          "player": "Edo Kayembe",
+          "minute": "60'",
+          "kind": "yellow",
+          "detail": null
+        },
+        {
+          "team": "Birmingham City",
+          "player": "Luis Vázquez",
+          "minute": "85'",
+          "kind": "yellow",
+          "detail": null
+        },
+        {
+          "team": "Birmingham City",
+          "player": "Alex Cochrane",
+          "minute": "90'+1'",
+          "kind": "yellow",
+          "detail": null
+        }
+      ],
+      "scorersComplete": true,
+      "stats": {
+        "home": {
+          "foulsCommitted": "11",
+          "yellowCards": "3",
+          "redCards": "0",
+          "offsides": "4",
+          "wonCorners": "0",
+          "saves": "3",
+          "possessionPct": "51",
+          "totalShots": "14",
+          "shotsOnTarget": "5"
+        },
+        "away": {
+          "foulsCommitted": "12",
+          "yellowCards": "3",
+          "redCards": "0",
+          "offsides": "4",
+          "wonCorners": "3",
+          "saves": "2",
+          "possessionPct": "49",
+          "totalShots": "18",
+          "shotsOnTarget": "6"
+        }
+      },
+      "statsAvailable": true,
       "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401880112",
       "kickoffUtc": "2026-12-08T20:00:00Z",
       "dateShort": "Tue 8 Dec",
@@ -3362,11 +3483,19 @@
     "scorers": [
       {
         "player": "August Priske",
-        "goals": 9,
+        "goals": 10,
         "penalties": 1,
         "byCompetition": {
           "Carabao Cup": 1,
-          "Championship": 8
+          "Championship": 9
+        }
+      },
+      {
+        "player": "Liam Millar",
+        "goals": 5,
+        "penalties": 0,
+        "byCompetition": {
+          "Championship": 5
         }
       },
       {
@@ -3387,14 +3516,6 @@
         }
       },
       {
-        "player": "Liam Millar",
-        "goals": 4,
-        "penalties": 0,
-        "byCompetition": {
-          "Championship": 4
-        }
-      },
-      {
         "player": "Alex Cochrane",
         "goals": 2,
         "penalties": 0,
@@ -3404,6 +3525,14 @@
       },
       {
         "player": "Carlos Vicente",
+        "goals": 2,
+        "penalties": 0,
+        "byCompetition": {
+          "Championship": 2
+        }
+      },
+      {
+        "player": "Max Bird",
         "goals": 2,
         "penalties": 0,
         "byCompetition": {
@@ -3428,14 +3557,6 @@
       },
       {
         "player": "Ethan Laird",
-        "goals": 1,
-        "penalties": 0,
-        "byCompetition": {
-          "Championship": 1
-        }
-      },
-      {
-        "player": "Max Bird",
         "goals": 1,
         "penalties": 0,
         "byCompetition": {
@@ -3492,11 +3613,16 @@
     "cards": [
       {
         "player": "Alex Cochrane",
-        "yellow": 5,
+        "yellow": 6,
         "red": 0
       },
       {
         "player": "Bright Osayi-Samuel",
+        "yellow": 5,
+        "red": 0
+      },
+      {
+        "player": "Christoph Klarer",
         "yellow": 5,
         "red": 0
       },
@@ -3506,17 +3632,17 @@
         "red": 0
       },
       {
-        "player": "Christoph Klarer",
-        "yellow": 4,
-        "red": 0
-      },
-      {
         "player": "Carlos Vicente",
         "yellow": 3,
         "red": 0
       },
       {
         "player": "Jay Stansfield",
+        "yellow": 3,
+        "red": 0
+      },
+      {
+        "player": "Luis Vázquez",
         "yellow": 3,
         "red": 0
       },
@@ -3532,11 +3658,6 @@
       },
       {
         "player": "Liam Millar",
-        "yellow": 2,
-        "red": 0
-      },
-      {
-        "player": "Luis Vázquez",
         "yellow": 2,
         "red": 0
       },
@@ -3562,6 +3683,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-07T20:55:05Z",
-  "updatedLabel": "Monday 7 December 2026, 20:55 UK"
+  "updatedAt": "2026-12-09T07:12:17Z",
+  "updatedLabel": "Wednesday 9 December 2026, 07:12 UK"
 }
