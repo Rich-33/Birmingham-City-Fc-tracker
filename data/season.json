@@ -736,7 +736,7 @@
         },
         {
           "team": "Birmingham City",
-          "player": "Jhon Solís",
+          "player": "Jhon Solis",
           "minute": "37'",
           "kind": "yellow",
           "detail": null
@@ -932,7 +932,7 @@
         },
         {
           "team": "Birmingham City",
-          "player": "Jhon Solís",
+          "player": "Jhon Solis",
           "minute": "77'",
           "kind": "yellow",
           "detail": null
@@ -1362,7 +1362,7 @@
           "player": "Liam Millar",
           "minute": "55'",
           "kind": "goal",
-          "assist": "Jhon Solís",
+          "assist": "Jhon Solis",
           "ownGoalByClub": null,
           "text": "Goal! Birmingham City 1, Middlesbrough 1. Liam Millar (Birmingham City) left footed shot from the left side of the box to the bottom left corner. Assisted by Jhon Solís."
         },
@@ -1690,7 +1690,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solís",
+          "player": "Jhon Solis",
           "minute": "23'",
           "kind": "yellow",
           "detail": null
@@ -1787,7 +1787,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solís",
+          "player": "Jhon Solis",
           "minute": "50'",
           "kind": "yellow",
           "detail": null
@@ -1991,7 +1991,7 @@
           "player": "Max Bird",
           "minute": "16'",
           "kind": "goal",
-          "assist": "Jhon Solís",
+          "assist": "Jhon Solis",
           "ownGoalByClub": null,
           "text": "Goal! Birmingham City 2, Millwall 0. Max Bird (Birmingham City) left footed shot from the centre of the box to the bottom right corner. Assisted by Jhon Solís with a headed pass."
         },
@@ -2324,7 +2324,7 @@
       "cards": [
         {
           "team": "Birmingham City",
-          "player": "Jhon Solís",
+          "player": "Jhon Solis",
           "minute": "20'",
           "kind": "yellow",
           "detail": null
@@ -3627,7 +3627,7 @@
         "red": 0
       },
       {
-        "player": "Jhon Solís",
+        "player": "Jhon Solis",
         "yellow": 5,
         "red": 0
       },
@@ -3683,6 +3683,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-09T22:38:25Z",
-  "updatedLabel": "Wednesday 9 December 2026, 22:38 UK"
+  "updatedAt": "2026-12-11T11:48:30Z",
+  "updatedLabel": "Friday 11 December 2026, 11:48 UK"
 }
