@@ -159,6 +159,21 @@
       },
       {
         "rank": 8,
+        "teamId": "358",
+        "team": "Bolton Wanderers",
+        "played": 21,
+        "won": 9,
+        "drawn": 3,
+        "lost": 9,
+        "goalsFor": 32,
+        "goalsAgainst": 37,
+        "goalDifference": -5,
+        "points": 30,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 9,
         "teamId": "398",
         "team": "Sheffield United",
         "played": 20,
@@ -173,7 +188,7 @@
         "isBlues": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "teamId": "334",
         "team": "Queens Park Rangers",
         "played": 20,
@@ -188,22 +203,22 @@
         "isBlues": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "teamId": "352",
         "team": "Wrexham",
-        "played": 20,
+        "played": 21,
         "won": 7,
         "drawn": 8,
-        "lost": 5,
+        "lost": 6,
         "goalsFor": 24,
-        "goalsAgainst": 22,
-        "goalDifference": 2,
+        "goalsAgainst": 23,
+        "goalDifference": 1,
         "points": 29,
         "deduction": 0,
         "isBlues": false
       },
       {
-        "rank": 11,
+        "rank": 12,
         "teamId": "385",
         "team": "Portsmouth",
         "played": 20,
@@ -218,7 +233,7 @@
         "isBlues": false
       },
       {
-        "rank": 12,
+        "rank": 13,
         "teamId": "365",
         "team": "Blackburn Rovers",
         "played": 20,
@@ -233,7 +248,7 @@
         "isBlues": false
       },
       {
-        "rank": 13,
+        "rank": 14,
         "teamId": "371",
         "team": "West Ham United",
         "played": 20,
@@ -248,7 +263,7 @@
         "isBlues": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "teamId": "381",
         "team": "Norwich City",
         "played": 20,
@@ -259,21 +274,6 @@
         "goalsAgainst": 30,
         "goalDifference": 9,
         "points": 28,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 15,
-        "teamId": "358",
-        "team": "Bolton Wanderers",
-        "played": 20,
-        "won": 8,
-        "drawn": 3,
-        "lost": 9,
-        "goalsFor": 31,
-        "goalsAgainst": 37,
-        "goalDifference": -6,
-        "points": 27,
         "deduction": 0,
         "isBlues": false
       },
@@ -3683,6 +3683,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-11T11:48:30Z",
-  "updatedLabel": "Friday 11 December 2026, 11:48 UK"
+  "updatedAt": "2026-12-12T00:41:15Z",
+  "updatedLabel": "Saturday 12 December 2026, 00:41 UK"
 }
