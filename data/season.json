@@ -2982,10 +2982,10 @@
       "stats": null,
       "statsAvailable": false,
       "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401939120",
-      "kickoffUtc": "2027-01-09T15:00:00Z",
+      "kickoffUtc": "2027-01-09T12:15:00Z",
       "dateShort": "Sat 9 Jan",
       "dateLong": "Saturday 9 January",
-      "timeUk": "15:00"
+      "timeUk": "12:15"
     },
     {
       "id": "401880573",
@@ -3747,6 +3747,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-13T22:58:49Z",
-  "updatedLabel": "Sunday 13 December 2026, 22:58 UK"
+  "updatedAt": "2026-12-15T16:15:25Z",
+  "updatedLabel": "Tuesday 15 December 2026, 16:15 UK"
 }
