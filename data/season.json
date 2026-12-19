@@ -84,6 +84,21 @@
       },
       {
         "rank": 3,
+        "teamId": "383",
+        "team": "West Bromwich Albion",
+        "played": 22,
+        "won": 12,
+        "drawn": 6,
+        "lost": 4,
+        "goalsFor": 34,
+        "goalsAgainst": 20,
+        "goalDifference": 14,
+        "points": 42,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 4,
         "teamId": "336",
         "team": "Stoke City",
         "played": 21,
@@ -94,21 +109,6 @@
         "goalsAgainst": 22,
         "goalDifference": 7,
         "points": 41,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 4,
-        "teamId": "383",
-        "team": "West Bromwich Albion",
-        "played": 21,
-        "won": 11,
-        "drawn": 6,
-        "lost": 4,
-        "goalsFor": 32,
-        "goalsAgainst": 20,
-        "goalDifference": 12,
-        "points": 39,
         "deduction": 0,
         "isBlues": false
       },
@@ -161,13 +161,13 @@
         "rank": 8,
         "teamId": "398",
         "team": "Sheffield United",
-        "played": 21,
+        "played": 22,
         "won": 8,
         "drawn": 8,
-        "lost": 5,
+        "lost": 6,
         "goalsFor": 33,
-        "goalsAgainst": 24,
-        "goalDifference": 9,
+        "goalsAgainst": 26,
+        "goalDifference": 7,
         "points": 32,
         "deduction": 0,
         "isBlues": false
@@ -3747,6 +3747,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-15T16:15:25Z",
-  "updatedLabel": "Tuesday 15 December 2026, 16:15 UK"
+  "updatedAt": "2026-12-19T01:42:27Z",
+  "updatedLabel": "Saturday 19 December 2026, 01:42 UK"
 }
