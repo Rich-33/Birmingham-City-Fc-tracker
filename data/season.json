@@ -2863,20 +2863,61 @@
       "competitionCode": "championship",
       "round": "Matchday 22",
       "timeKnown": true,
-      "status": "scheduled",
-      "statusDetail": null,
+      "status": "live",
+      "statusDetail": "HT",
       "venue": "St. Andrew's Stadium",
       "attendance": null,
       "homeTeam": "Birmingham City",
       "awayTeam": "West Ham United",
       "bluesHome": true,
-      "homeScore": null,
-      "awayScore": null,
-      "scorers": [],
-      "cards": [],
+      "homeScore": 0,
+      "awayScore": 1,
+      "scorers": [
+        {
+          "team": "West Ham United",
+          "player": "Konstantinos Mavropanos",
+          "minute": "42'",
+          "kind": "goal",
+          "assist": "Divine Mukasa",
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 0, West Ham United 1. Konstantinos Mavropanos (West Ham United) header from very close range to the bottom left corner. Assisted by Divine Mukasa with a cross following a corner."
+        }
+      ],
+      "cards": [
+        {
+          "team": "West Ham United",
+          "player": "Morato",
+          "minute": "13'",
+          "kind": "yellow",
+          "detail": null
+        }
+      ],
       "scorersComplete": false,
-      "stats": null,
-      "statsAvailable": false,
+      "stats": {
+        "home": {
+          "foulsCommitted": "4",
+          "yellowCards": "0",
+          "redCards": "0",
+          "offsides": "1",
+          "wonCorners": "3",
+          "saves": "1",
+          "possessionPct": "44.7",
+          "totalShots": "1",
+          "shotsOnTarget": "0"
+        },
+        "away": {
+          "foulsCommitted": "4",
+          "yellowCards": "1",
+          "redCards": "0",
+          "offsides": "4",
+          "wonCorners": "1",
+          "saves": "0",
+          "possessionPct": "55.3",
+          "totalShots": "2",
+          "shotsOnTarget": "2"
+        }
+      },
+      "statsAvailable": true,
       "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401880088",
       "kickoffUtc": "2026-12-19T12:30:00Z",
       "dateShort": "Sat 19 Dec",
@@ -3747,6 +3788,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-19T01:42:27Z",
-  "updatedLabel": "Saturday 19 December 2026, 01:42 UK"
+  "updatedAt": "2026-12-19T13:26:53Z",
+  "updatedLabel": "Saturday 19 December 2026, 13:26 UK"
 }
