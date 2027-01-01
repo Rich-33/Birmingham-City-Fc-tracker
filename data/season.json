@@ -86,13 +86,13 @@
         "rank": 3,
         "teamId": "380",
         "team": "Wolverhampton Wanderers",
-        "played": 24,
+        "played": 25,
         "won": 12,
         "drawn": 8,
-        "lost": 4,
+        "lost": 5,
         "goalsFor": 40,
-        "goalsAgainst": 26,
-        "goalDifference": 14,
+        "goalsAgainst": 28,
+        "goalDifference": 12,
         "points": 44,
         "deduction": 0,
         "isBlues": false
@@ -234,6 +234,21 @@
       },
       {
         "rank": 13,
+        "teamId": "391",
+        "team": "Millwall",
+        "played": 25,
+        "won": 9,
+        "drawn": 6,
+        "lost": 10,
+        "goalsFor": 37,
+        "goalsAgainst": 38,
+        "goalDifference": -1,
+        "points": 33,
+        "deduction": 0,
+        "isBlues": false
+      },
+      {
+        "rank": 14,
         "teamId": "358",
         "team": "Bolton Wanderers",
         "played": 24,
@@ -248,7 +263,7 @@
         "isBlues": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "teamId": "365",
         "team": "Blackburn Rovers",
         "played": 24,
@@ -263,7 +278,7 @@
         "isBlues": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "teamId": "347",
         "team": "Cardiff City",
         "played": 24,
@@ -274,21 +289,6 @@
         "goalsAgainst": 45,
         "goalDifference": -1,
         "points": 31,
-        "deduction": 0,
-        "isBlues": false
-      },
-      {
-        "rank": 16,
-        "teamId": "391",
-        "team": "Millwall",
-        "played": 24,
-        "won": 8,
-        "drawn": 6,
-        "lost": 10,
-        "goalsFor": 35,
-        "goalsAgainst": 38,
-        "goalDifference": -3,
-        "points": 30,
         "deduction": 0,
         "isBlues": false
       },
@@ -3192,20 +3192,61 @@
       "competitionCode": "championship",
       "round": "Matchday 25",
       "timeKnown": true,
-      "status": "scheduled",
-      "statusDetail": null,
+      "status": "live",
+      "statusDetail": "HT",
       "venue": "St. Andrew's Stadium",
       "attendance": null,
       "homeTeam": "Birmingham City",
       "awayTeam": "Portsmouth",
       "bluesHome": true,
-      "homeScore": null,
-      "awayScore": null,
-      "scorers": [],
-      "cards": [],
+      "homeScore": 0,
+      "awayScore": 1,
+      "scorers": [
+        {
+          "team": "Portsmouth",
+          "player": "Ryan Kavuma-Mcqueen",
+          "minute": "17'",
+          "kind": "penalty",
+          "assist": null,
+          "ownGoalByClub": null,
+          "text": "Goal! Birmingham City 0, Portsmouth 1. Ryan Kavuma-McQueen (Portsmouth) converts the penalty with a left footed shot to the bottom right corner."
+        }
+      ],
+      "cards": [
+        {
+          "team": "Portsmouth",
+          "player": "Zak Swanson",
+          "minute": "45'+1'",
+          "kind": "yellow",
+          "detail": null
+        }
+      ],
       "scorersComplete": false,
-      "stats": null,
-      "statsAvailable": false,
+      "stats": {
+        "home": {
+          "foulsCommitted": "7",
+          "yellowCards": "0",
+          "redCards": "0",
+          "offsides": "0",
+          "wonCorners": "4",
+          "saves": "1",
+          "possessionPct": "56.7",
+          "totalShots": "17",
+          "shotsOnTarget": "2"
+        },
+        "away": {
+          "foulsCommitted": "7",
+          "yellowCards": "1",
+          "redCards": "0",
+          "offsides": "0",
+          "wonCorners": "1",
+          "saves": "2",
+          "possessionPct": "43.3",
+          "totalShots": "4",
+          "shotsOnTarget": "2"
+        }
+      },
+      "statsAvailable": true,
       "reportUrl": "https://www.espn.com/soccer/match/_/gameId/401879665",
       "kickoffUtc": "2027-01-01T15:00:00Z",
       "dateShort": "Fri 1 Jan",
@@ -4019,6 +4060,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-30T03:01:45Z",
-  "updatedLabel": "Wednesday 30 December 2026, 03:01 UK"
+  "updatedAt": "2027-01-01T15:56:54Z",
+  "updatedLabel": "Friday 1 January 2027, 15:56 UK"
 }
